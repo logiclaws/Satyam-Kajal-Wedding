@@ -99,7 +99,7 @@ h1,h2,h3,.section-title,.date-day,.date-month,.venue-name{font-family:'Cormorant
 .paper-flourish.lower{margin-top:8px}
 .envelope-front{position:absolute;z-index:3;left:0;right:0;bottom:14px;height:145px;clip-path:polygon(0 0,50% 63%,100% 0,100% 100%,0 100%);background:linear-gradient(145deg,#741b35,#4b1024);border-bottom:1.5px solid var(--gold);display:flex;justify-content:center;align-items:center;padding-top:54px;color:#f8edcf;font:600 20px 'Cormorant Garamond',serif}
 .envelope-front i{font-style:italic;color:#e3c77e}
-.envelope-flap{position:absolute;z-index:4;left:0;right:0;top:106px;height:166px;transform-origin:50% 0;transform:rotateX(0);transform-style:preserve-3d;backface-visibility:visible;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(145deg,#168268,#741b35);border-top:1px solid rgba(184,137,47,.8);transition:transform 1.05s cubic-bezier(.25,.72,.2,1)}
+.envelope-flap{position:absolute;z-index:4;left:0;right:0;top:106px;height:166px;transform-origin:50% 0;transform:rotateX(0);transform-style:preserve-3d;backface-visibility:visible;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(145deg,#741b35,#741b35);border-top:1px solid rgba(184,137,47,.8);transition:transform 1.05s cubic-bezier(.25,.72,.2,1)}
 .envelope-seal{position:absolute;z-index:5;left:50%;top:187px;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#e4c779,#a87620);border:2px solid #f2dda7;box-shadow:0 3px 8px #44351d55;color:#fff8e6;font:600 13px 'Cormorant Garamond',serif;transition:opacity .3s,transform .45s}
 .envelope-seal span{color:#fff0c5}
 #intro.opening .envelope-flap{transform:rotateX(180deg)}
@@ -107,18 +107,18 @@ h1,h2,h3,.section-title,.date-day,.date-month,.venue-name{font-family:'Cormorant
 #intro.opening .letter-paper{transform:translateY(-83px);transition-delay:.32s}
 #intro.opening .opening-hint,#intro.opening .enter{opacity:0;transform:translateY(8px);pointer-events:none}
 .opening-hint{font:italic 500 18px 'Cormorant Garamond',serif;color:var(--em);margin:26px 0 0;transition:opacity .3s,transform .3s}
-.enter{margin-top:17px;padding:13px 25px;border:1px solid var(--gold);border-radius:999px;background:var(--em);color:#fffdf7;font:700 10px Lato,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;box-shadow:0 7px 18px rgba(11,93,75,.15);transition:background .2s,transform .2s,opacity .3s}
-.enter:hover{background:#084638;transform:translateY(-1px)}
+.enter{margin-top:17px;padding:13px 25px;border:1px solid var(--gold);border-radius:999px;background:var(--em);color:#fffdf7;font:700 10px Lato,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;box-shadow:0 7px 18px rgba(75,16,36,.15);transition:background .2s,transform .2s,opacity .3s}
+.enter:hover{background:#4b1024;transform:translateY(-1px)}
 .enter:focus-visible,.pill:focus-visible,.map-link:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 #site{opacity:0;visibility:hidden;transition:opacity 1s ease,visibility 1s ease}
 body.open #site{opacity:1;visibility:visible}body.open #intro{opacity:0;visibility:hidden;pointer-events:none}
 /* Harmonized controls, cards and text across the full invitation */
-.pill,.map-link{border:1px solid var(--gold);border-radius:999px;background:#741b35;color:#fffdf7!important;padding:13px 23px;text-decoration:none;font:700 10px Lato,sans-serif;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 6px 16px rgba(11,93,75,.12)}
-.pill:hover,.map-link:hover{background:#084638}
+.pill,.map-link{border:1px solid var(--gold);border-radius:999px;background:#741b35;color:#fffdf7!important;padding:13px 23px;text-decoration:none;font:700 10px Lato,sans-serif;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 6px 16px rgba(75,16,36,.12)}
+.pill:hover,.map-link:hover{background:#4b1024}
 .section{color:var(--ink)}.section.dark,.section.light{background:#fbf7ee;color:var(--ink)}
 .section:nth-of-type(even){background:#f4f1ea}
 .section-label{color:var(--gold)}.section-title{color:var(--em)}.section-intro{color:#6f6a5f}.light .section-intro{color:#6f6a5f}
-.date-card{background:linear-gradient(145deg,#8b2945,#4b1024);border:1px solid var(--gold);box-shadow:0 16px 36px rgba(11,93,75,.16)}
+.date-card{background:linear-gradient(145deg,#8b2945,#4b1024);border:1px solid var(--gold);box-shadow:0 16px 36px rgba(75,16,36,.16)}
 .date-day,.date-month{color:#fff4d8}.date-small{color:#ead9b5}.date-venue{color:#fffdf7}
 .event h3,.story-caption{color:var(--em)}.event p{color:#625c50}.dress{border:1px solid var(--gold);color:var(--em);background:#fffdf7}
 .story-item{border-color:var(--gold)}.reception{background:linear-gradient(145deg,#8b2945,#4b1024);border:1px solid var(--gold);color:#fff4d8}.reception p{color:#f4e8cf}
@@ -188,7 +188,7 @@ body.open #site{opacity:1}
 .photo-ornament{position:absolute;right:4px;bottom:12px;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:var(--em);border:1px solid #e6cb8d;color:#f9e9bd;font-size:13px}
 .hero-monogram{margin:18px 0 10px;font-size:23px}
 .names{font-size:clamp(48px,13vw,66px);line-height:.9;text-shadow:none}
-.family-line{margin:5px auto 0;color:#514a3e;font:500 11px/1.5 Lato,sans-serif;letter-spacing:.015em}
+.family-line{margin:15px auto 0;color:#514a3e;font:500 11px/1.5 Lato,sans-serif;letter-spacing:.015em}
 .family-line span{display:block;color:#9a6e1f;font-size:9px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1px}
 .amp{margin:7px 0;font-size:24px}
 .hero-note{margin-top:16px;font-size:10px}
@@ -554,6 +554,32 @@ body.open .hero-inner{animation:heroWelcome 1.2s cubic-bezier(.2,.7,.2,1) both}
 #date .date-card .date-venue{color:#fff8ed!important;font-size:12px;font-weight:600;letter-spacing:.035em;text-shadow:0 1px 1px rgba(35,5,16,.28)}
 #date .date-card .date-day{font-family:Arial,Helvetica,sans-serif!important;font-size:68px!important;font-weight:700!important;font-variant-numeric:lining-nums tabular-nums!important;font-feature-settings:"lnum" 1,"tnum" 1!important;letter-spacing:.025em;line-height:1!important;color:#fffaf0!important;text-shadow:0 2px 0 rgba(65,10,28,.22);margin:15px 0 8px!important}
 #date .date-card .date-month{color:#fff0d4!important;font-weight:600;text-shadow:0 1px 1px rgba(35,5,16,.25)}
+
+/* Minimal icon-only music control; invitation design remains unchanged */
+.music-toggle{
+  position:fixed;right:max(18px,env(safe-area-inset-right));
+  bottom:max(18px,env(safe-area-inset-bottom));z-index:90;
+  width:46px;height:46px;display:flex;align-items:center;justify-content:center;
+  padding:0;border:1px solid #b8892f;border-radius:50%;
+  background:rgba(116,27,53,.96);color:#fff8e8;
+  box-shadow:0 5px 18px rgba(43,20,27,.18);
+  cursor:pointer;transition:opacity .25s,transform .25s,background .2s;
+}
+.music-toggle[hidden]{display:none}
+.music-toggle:hover{background:#4b1024;transform:translateY(-2px)}
+.music-toggle:focus-visible{outline:2px solid #b8892f;outline-offset:3px}
+.music-icon{font:600 19px/1 Lato,sans-serif;display:block;transform:translateX(.5px)}
+@media(max-width:380px){.music-toggle{right:13px;bottom:13px;width:42px;height:42px}}
+
+/* Keep the floating music control away from the rightmost Seconds counter. */
+.music-toggle{left:max(18px,env(safe-area-inset-left));right:auto}
+@media(max-width:380px){.music-toggle{left:13px;right:auto}}
+/* Ensure all four countdown values, including Seconds, remain fully visible. */
+.countdown{width:100%;max-width:340px;gap:clamp(4px,2vw,9px);padding:0 2px}
+.time-unit{min-width:0;max-width:none;flex:1 1 0;padding:12px 2px}
+.time-unit b{white-space:nowrap;font-size:clamp(24px,7vw,29px);font-variant-numeric:tabular-nums}
+.time-unit span{display:block;white-space:nowrap;font-size:clamp(7px,2vw,8px);letter-spacing:.12em}
+
 </style>
 </head>
 <body>
@@ -577,16 +603,23 @@ body.open .hero-inner{animation:heroWelcome 1.2s cubic-bezier(.2,.7,.2,1) both}
   </div>
   <div id="tap" style="visibility:hidden">Touch to open your invitation</div>
 </div>
+
+<audio id="weddingMusic" src="assets/opening-invitation.mp3" preload="auto" loop></audio>
+<button id="musicToggle" class="music-toggle" type="button"
+        aria-label="Pause wedding music" aria-pressed="true" title="Pause music" hidden>
+  <span id="musicIcon" class="music-icon" aria-hidden="true">♫</span>
+</button>
+
 <div id="site">
 <header class="hero">
   <div class="hero-inner">
     <div class="eyebrow">Together with their families</div>
     <div class="hero-crest" aria-hidden="true"><span>✦</span></div>
     <div class="hero-monogram">S <i>&amp;</i> K</div>
-    <h1 class="names">Satyam</h1>
+    <h1 class="names">Satyam</h1><br/>
     <div class="family-line"><span>Son of</span> Raj Angrish &amp; Poonam Angrish</div>
     <span class="amp">&amp;</span>
-    <h1 class="names">Kajal</h1>
+    <h1 class="names">Kajal</h1><br/>
     <div class="family-line"><span>Daughter of</span> Ravi Kumar &amp; Rajni</div>
     <p class="hero-note">request the pleasure of your company at the celebration of their wedding</p>
   </div>
@@ -610,11 +643,10 @@ body.open .hero-inner{animation:heroWelcome 1.2s cubic-bezier(.2,.7,.2,1) both}
       <div class="date-pull" id="datePull" role="slider" aria-label="Pull down to reveal date" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><b></b><i></i></div>
       <div class="date-finger" id="dateFinger" aria-hidden="true">👇</div>
     </div>
-  </div>
+  </div><br/><br/>
   <div class="countdown reveal" id="countdown" aria-label="Countdown to wedding">
     <div class="time-unit"><b>--</b><span>Days</span></div><div class="time-unit"><b>--</b><span>Hours</span></div><div class="time-unit"><b>--</b><span>Minutes</span></div><div class="time-unit"><b>--</b><span>Seconds</span></div>
   </div>
-  <button class="pill reveal" id="calendar">Add to calendar ↓</button>
 </section>
 
 <section class="section" id="festivities">
@@ -657,6 +689,33 @@ body.open .hero-inner{animation:heroWelcome 1.2s cubic-bezier(.2,.7,.2,1) both}
   const boxw = document.getElementById('boxw');
   const tap = document.getElementById('tap');
   let opened = false;
+  const weddingMusic = document.getElementById('weddingMusic');
+  const musicToggle = document.getElementById('musicToggle');
+  const musicIcon = document.getElementById('musicIcon');
+
+  function syncMusicControl(){
+    if(!weddingMusic || !musicToggle) return;
+    const playing = !weddingMusic.paused;
+    musicToggle.hidden = !document.body.classList.contains('open');
+    musicToggle.setAttribute('aria-label', playing ? 'Pause wedding music' : 'Play wedding music');
+    musicToggle.setAttribute('title', playing ? 'Pause music' : 'Play music');
+    musicToggle.setAttribute('aria-pressed', playing ? 'true' : 'false');
+    if(musicIcon) musicIcon.textContent = playing ? '♫' : '♫̸';
+  }
+
+  if(weddingMusic && musicToggle){
+    weddingMusic.addEventListener('play', syncMusicControl);
+    weddingMusic.addEventListener('pause', syncMusicControl);
+    musicToggle.addEventListener('click', async ()=>{
+      if(weddingMusic.paused){
+        try { await weddingMusic.play(); } catch(e) { syncMusicControl(); }
+      } else {
+        weddingMusic.pause();
+      }
+      syncMusicControl();
+    });
+  }
+
   (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(()=>{
     setTimeout(()=>{
       const loader=document.getElementById('ld');
@@ -668,12 +727,18 @@ body.open .hero-inner{animation:heroWelcome 1.2s cubic-bezier(.2,.7,.2,1) both}
   function openBox(){
     if(opened || tap.style.visibility!=='visible') return;
     opened=true;
+    if(weddingMusic){
+      weddingMusic.volume = 0;
+      weddingMusic.play().then(syncMusicControl).catch(()=>syncMusicControl());
+    }
     boxw.classList.add('op');
     tap.style.opacity=0;
     // Let the envelope flap open first, then dissolve into the couple's names.
     window.setTimeout(()=>{
       boxw.classList.add('depart');
       document.body.classList.add('open');
+      if(weddingMusic && !weddingMusic.paused) weddingMusic.volume = 0.8;
+      syncMusicControl();
     },1050);
     window.setTimeout(()=>intro.remove(),2600);
   }
@@ -736,12 +801,6 @@ body.open .hero-inner{animation:heroWelcome 1.2s cubic-bezier(.2,.7,.2,1) both}
     countdown.querySelectorAll('b').forEach((el,i)=>el.textContent=String(values[i]).padStart(2,'0'));
   }
   updateCountdown();setInterval(updateCountdown,1000);
-
-  document.getElementById('calendar').addEventListener('click',()=>{
-    const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Satyam and Kajal//Wedding Invitation//EN','BEGIN:VEVENT','UID:satyam-kajal-wedding-20261211','DTSTAMP:20260101T000000Z','DTSTART;TZID=Asia/Kolkata:20261211T043000','SUMMARY:Satyam & Kajal Wedding','LOCATION:Marvel Resort\\, Banga Road\\, Phagwara','END:VEVENT','END:VCALENDAR'].join('\r\n');
-    const blob=new Blob([ics],{type:'text/calendar;charset=utf-8'});const url=URL.createObjectURL(blob);
-    const a=document.createElement('a');a.href=url;a.download='Satyam-Kajal-Wedding.ics';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
-  });
 })();
 </script>
 </body>
